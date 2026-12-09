@@ -1,6 +1,6 @@
 # Hi, I'm Sai Vivek
 
-### Computer Science Student | Software Developer | Aspiring Open Source Contributor
+### Computer Science Student | Software Developer 
 
 I'm a Computer Science student at **BITS Pilani**, interested in software development and emerging technologies.
 I have one year of professional experience at **Mage Data**, working with the Product Management & Engineering team on web development, database handling, and data masking assurance.
